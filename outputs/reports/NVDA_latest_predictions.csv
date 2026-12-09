@@ -1,0 +1,5 @@
+ticker,as_of_date,last_close,model,is_best,predicted_next_close,implied_change_pct
+NVDA,2026-12-08,129.86,Naive Baseline,False,129.86,0.0
+NVDA,2026-12-08,129.86,Linear Regression,False,129.3405,-0.4
+NVDA,2026-12-08,129.86,Random Forest,True,132.0295,1.6707
+NVDA,2026-12-08,129.86,Gradient Boosting,False,127.5603,-1.7709

@@ -1,0 +1,5 @@
+ticker,as_of_date,last_close,model,is_best,predicted_next_close,implied_change_pct
+MSFT,2026-12-08,476.88,Naive Baseline,False,476.88,0.0
+MSFT,2026-12-08,476.88,Linear Regression,True,478.238,0.2848
+MSFT,2026-12-08,476.88,Random Forest,False,479.2561,0.4983
+MSFT,2026-12-08,476.88,Gradient Boosting,False,478.9608,0.4363

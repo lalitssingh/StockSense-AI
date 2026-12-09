@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Downloaded and generated data (re-created by `python main.py`)
+data/raw/*.csv
+data/processed/*.csv
+
+# Trained models (can be large; re-created by `python main.py`)
+models/*.joblib
+
+# Secrets (never commit these)
+.env
+.streamlit/secrets.toml
+
+# Logs
+*.log

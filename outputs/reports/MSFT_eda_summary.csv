@@ -1,0 +1,2 @@
+ticker,start_date,end_date,trading_days,first_close,last_close,total_return_pct,cagr_pct,annualised_volatility_pct,max_drawdown_pct,best_day_pct,worst_day_pct,avg_daily_volume
+MSFT,2021-12-09,2026-12-08,1254,333.1,476.88,43.16,7.45,28.61,-37.45,15.51,-9.99,26852371

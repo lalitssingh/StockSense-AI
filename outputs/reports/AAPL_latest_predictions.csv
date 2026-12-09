@@ -1,0 +1,5 @@
+ticker,as_of_date,last_close,model,is_best,predicted_next_close,implied_change_pct
+AAPL,2026-12-08,354.05,Naive Baseline,False,354.05,0.0
+AAPL,2026-12-08,354.05,Linear Regression,False,354.1163,0.0187
+AAPL,2026-12-08,354.05,Random Forest,True,354.2454,0.0552
+AAPL,2026-12-08,354.05,Gradient Boosting,False,354.2049,0.0438

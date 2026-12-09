@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-12-09 15:49",
+  "tickers": [
+    "AAPL",
+    "MSFT",
+    "NVDA"
+  ],
+  "years": 5,
+  "target_mode": "return",
+  "train_frac": 0.7,
+  "val_frac": 0.15,
+  "tuned": true,
+  "data_cleaning": {
+    "AAPL": {
+      "rows_in": 1254,
+      "duplicates_removed": 0,
+      "missing_values_before": {},
+      "values_forward_filled": 0,
+      "rows_dropped": 0,
+      "high_low_inconsistencies": 0,
+      "rows_out": 1254,
+      "start_date": "2021-12-09",
+      "end_date": "2026-12-08",
+      "source": "download"
+    },
+    "MSFT": {
+      "rows_in": 1254,
+      "duplicates_removed": 0,
+      "missing_values_before": {},
+      "values_forward_filled": 0,
+      "rows_dropped": 0,
+      "high_low_inconsistencies": 0,
+      "rows_out": 1254,
+      "start_date": "2021-12-09",
+      "end_date": "2026-12-08",
+      "source": "download"
+    },
+    "NVDA": {
+      "rows_in": 1254,
+      "duplicates_removed": 0,
+      "missing_values_before": {},
+      "values_forward_filled": 0,
+      "rows_dropped": 0,
+      "high_low_inconsistencies": 0,
+      "rows_out": 1254,
+      "start_date": "2021-12-09",
+      "end_date": "2026-12-08",
+      "source": "download"
+    }
+  }
+}

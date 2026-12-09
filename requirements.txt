@@ -1,0 +1,24 @@
+# StockSense AI — Python dependencies
+# Install with:  pip install -r requirements.txt
+
+# Data
+yfinance>=1.0
+pandas>=2.2
+numpy>=2.0
+
+# Machine learning
+scikit-learn>=1.5
+joblib>=1.4
+xgboost>=2.1          # optional at runtime: skipped automatically if it cannot load
+
+# Visualisation
+matplotlib>=3.9
+seaborn>=0.13
+
+# Dashboard
+streamlit>=1.50
+plotly>=6.0
+
+# Notebooks and tests
+ipykernel>=6.29
+pytest>=8.0

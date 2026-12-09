@@ -1,0 +1,13 @@
+ticker,as_of_date,last_close,model,is_best,predicted_next_close,implied_change_pct
+AAPL,2026-12-08,354.05,Naive Baseline,False,354.05,0.0
+AAPL,2026-12-08,354.05,Linear Regression,False,354.1163,0.0187
+AAPL,2026-12-08,354.05,Random Forest,True,354.2454,0.0552
+AAPL,2026-12-08,354.05,Gradient Boosting,False,354.2049,0.0438
+MSFT,2026-12-08,476.88,Naive Baseline,False,476.88,0.0
+MSFT,2026-12-08,476.88,Linear Regression,True,478.238,0.2848
+MSFT,2026-12-08,476.88,Random Forest,False,479.2561,0.4983
+MSFT,2026-12-08,476.88,Gradient Boosting,False,478.9608,0.4363
+NVDA,2026-12-08,129.86,Naive Baseline,False,129.86,0.0
+NVDA,2026-12-08,129.86,Linear Regression,False,129.3405,-0.4
+NVDA,2026-12-08,129.86,Random Forest,True,132.0295,1.6707
+NVDA,2026-12-08,129.86,Gradient Boosting,False,127.5603,-1.7709
