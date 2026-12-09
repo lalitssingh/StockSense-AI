@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📈 StockSense AI
+# 📈 StockSense 
 
 ### Stock Price Prediction & Market Trend Analysis Using Machine Learning
 
@@ -16,7 +16,7 @@ closing price for US stocks and asks the question most tutorials skip:
 
 </div>
 
-> ⚠️ **Educational project.** StockSense AI is a learning and portfolio project. It is not
+> ⚠️ **Educational project.** StockSense is a learning and portfolio project. It is not
 > a trading system, and nothing in this repository is investment advice.
 
 ---
@@ -39,7 +39,7 @@ closing price for US stocks and asks the question most tutorials skip:
 
 ## Overview
 
-StockSense AI downloads five years of daily market data for **Apple (AAPL)**, **Microsoft
+StockSense downloads five years of daily market data for **Apple (AAPL)**, **Microsoft
 (MSFT)** and **NVIDIA (NVDA)**. It cleans the data, engineers 20+ financial features,
 trains five forecasting approaches and evaluates them out-of-sample. Results are published
 as charts, CSV reports and an interactive **Streamlit dashboard**.
